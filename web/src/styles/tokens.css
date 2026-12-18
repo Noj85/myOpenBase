@@ -1,0 +1,124 @@
+/* myOpenBase design tokens. tokens.json holds the same values. */
+@font-face{font-family:"Gabarito Variable";src:url("../fonts/gabarito-latin-ext-wght-normal.woff2") format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0}
+@font-face{font-family:"Gabarito Variable";src:url("../fonts/gabarito-latin-wght-normal.woff2") format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212}
+@font-face{font-family:"Atkinson Hyperlegible Next Variable";src:url("../fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0}
+@font-face{font-family:"Atkinson Hyperlegible Next Variable";src:url("../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212}
+@font-face{font-family:"Atkinson Hyperlegible Mono Variable";src:url("../fonts/atkinson-hyperlegible-mono-latin-ext-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0}
+@font-face{font-family:"Atkinson Hyperlegible Mono Variable";src:url("../fonts/atkinson-hyperlegible-mono-latin-wght-normal.woff2") format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212}
+:root {
+  color-scheme: light;
+  --ground: #E8EEF5; /* Page background */
+  --surface: #FFFFFF; /* Panels, fields, dialogs */
+  --sunken: #DAE3EE; /* Code, logs, inset areas */
+  --quiet: #D3DEEB; /* Quiet buttons and tags */
+  --line: #75849F; /* Field outlines only. Never a divider */
+  --ink: #16203A; /* Main text */
+  --ink-soft: #46536F; /* Helper text, timestamps */
+  --denim: #27458A; /* Primary button, links, active navigation */
+  --denim-strong: #1B3269; /* Primary button on hover and press */
+  --on-denim: #FFFFFF; /* Text and icons on denim */
+  --denim-wash: #D3DFF5; /* Selected navigation, information notes */
+  --stitch: #F0A02F; /* Focus ring partner, logo card, write mode edge */
+  --running: #14694A; /* Running and success, text and icon */
+  --running-wash: #CFEDDF; /* Background behind running */
+  --caution: #7A4700; /* Pending and write mode, text and icon */
+  --caution-wash: #FCE6BF; /* Background behind caution */
+  --danger: #A32A24; /* Problems and delete, text and icon */
+  --danger-wash: #FADCD8; /* Background behind danger */
+  --on-danger: #FFFFFF; /* Text on a solid danger button */
+  --focus: #27458A; /* Keyboard focus ring */
+  --pocket-blue: #2F62B5; /* Project color */
+  --pocket-moss: #4C7A34; /* Project color */
+  --pocket-rust: #B4512B; /* Project color */
+  --pocket-plum: #8A3F7A; /* Project color */
+  --pocket-ochre: #946600; /* Project color */
+  --pocket-teal: #12757A; /* Project color */
+  --font-display: "Gabarito Variable", "Trebuchet MS", sans-serif;
+  --font-text: "Atkinson Hyperlegible Next Variable", Verdana, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono Variable", ui-monospace, Menlo, monospace;
+  --type-title: 700 2.125rem/2.5rem var(--font-display);
+  --type-heading: 600 1.375rem/1.75rem var(--font-display);
+  --type-subheading: 600 1.125rem/1.5rem var(--font-display);
+  --type-body: 400 1rem/1.5rem var(--font-text);
+  --type-body-strong: 650 1rem/1.5rem var(--font-text);
+  --type-small: 400 0.875rem/1.25rem var(--font-text);
+  --type-code: 400 0.875rem/1.375rem var(--font-mono);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-field: 10px;
+  --radius-panel: 16px;
+  --radius-pocket: 14px 14px 36px 36px;
+  --radius-pill: 999px;
+  --lift: 0 24px 64px rgb(10 16 28 / .32); /* Dialogs only */
+  --ease: cubic-bezier(.2,.8,.3,1);
+  --move: 220ms;
+  --select-arrow: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2316203A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ground: #0F1726;
+    --surface: #1A253A;
+    --sunken: #0A101C;
+    --quiet: #2C3B57;
+    --line: #7486A6;
+    --ink: #EAF0FA;
+    --ink-soft: #AEBBD2;
+    --denim: #A9C2F8;
+    --denim-strong: #C6D7FC;
+    --on-denim: #0F1B36;
+    --denim-wash: #263A63;
+    --stitch: #F0A02F;
+    --running: #7FDCB2;
+    --running-wash: #173F33;
+    --caution: #F6C677;
+    --caution-wash: #47330F;
+    --danger: #FFB0A8;
+    --danger-wash: #541F1D;
+    --on-danger: #3A0D0B;
+    --focus: #F0A02F;
+    --pocket-blue: #7FA8EE;
+    --pocket-moss: #94C274;
+    --pocket-rust: #EE9069;
+    --pocket-plum: #D78BC6;
+    --pocket-ochre: #DDB04A;
+    --pocket-teal: #5FC0C4;
+    --select-arrow: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23EAF0FA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0F1726;
+  --surface: #1A253A;
+  --sunken: #0A101C;
+  --quiet: #2C3B57;
+  --line: #7486A6;
+  --ink: #EAF0FA;
+  --ink-soft: #AEBBD2;
+  --denim: #A9C2F8;
+  --denim-strong: #C6D7FC;
+  --on-denim: #0F1B36;
+  --denim-wash: #263A63;
+  --stitch: #F0A02F;
+  --running: #7FDCB2;
+  --running-wash: #173F33;
+  --caution: #F6C677;
+  --caution-wash: #47330F;
+  --danger: #FFB0A8;
+  --danger-wash: #541F1D;
+  --on-danger: #3A0D0B;
+  --focus: #F0A02F;
+  --pocket-blue: #7FA8EE;
+  --pocket-moss: #94C274;
+  --pocket-rust: #EE9069;
+  --pocket-plum: #D78BC6;
+  --pocket-ochre: #DDB04A;
+  --pocket-teal: #5FC0C4;
+  --select-arrow: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23EAF0FA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+}

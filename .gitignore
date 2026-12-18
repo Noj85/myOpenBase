@@ -1,0 +1,17 @@
+data/
+bin/
+build/
+.gocache/
+.gomodcache/
+.gopath/
+.npm-cache/
+.install-test/
+.smoke-data/
+.smoke.log
+.smoke.pid
+web/node_modules/
+web/dist/*
+!web/dist/index.html
+.vite.pid
+*.log
+.DS_Store
